@@ -1,0 +1,6 @@
+{
+  "name": "Kalkulator Inflasi Indonesia",
+  "description": "Kalkulator inflasi Indonesia akurat menggunakan data historis Indeks Harga Konsumen (IHK) BPS sejak tahun 1970 dengan analisis konteks ekonomi cerdas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
